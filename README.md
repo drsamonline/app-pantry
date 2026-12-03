@@ -1,5 +1,11 @@
 # Pantry
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-pantry — What you have, what goes first, what to buy — expiry is the order the shelf is in, not a column." width="100%">
+</p>
+<!-- visual:end -->
+
 What you have, what goes first, what to buy. **Expiry is not a column here — it is the order the
 app works in.**
 
