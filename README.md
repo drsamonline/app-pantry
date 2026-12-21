@@ -76,6 +76,12 @@ node tests/ui-tests.js        # the page in jsdom — 41 assertions (needs the d
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+128 passed, 0 failed
+```
+
 Mutation-tested four ways on 25/11/2026: sorting a past date last (6 failures), accepting a
 non-numeric quantity (2), treating an absent ingredient as present (4), and resetting a corrupt
 pantry (3) each turned the suite red; restored, 84/84.
